@@ -1,6 +1,6 @@
 baseURL = "https://yolgie.github.io/prompt-zum-sonntag/"
 title = "Prompt zum Sonntag"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 theme = "PaperMod"
 timeZone = "Europe/Vienna"
