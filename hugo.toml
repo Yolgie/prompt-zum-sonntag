@@ -15,8 +15,8 @@ ShowToc = false
 disableSpecial1stPost = true
 
 [params.homeInfoParams]
-Title = "Prompt zum Sonntag"
-Content = "Zum Nachdenken. Nicht zum Nachbeten."
+Title = "Zum Nachdenken. Nicht zum Nachbeten."
+Content = ""
 
 [[menu.main]]
 name = "Tags"
