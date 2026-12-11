@@ -1,0 +1,37 @@
+baseURL = "https://yolgie.github.io/prompt-zum-sonntag/"
+title = "Prompt zum Sonntag"
+languageCode = "en"
+defaultContentLanguage = "en"
+theme = "PaperMod"
+timeZone = "Europe/Vienna"
+
+[params]
+description = "Zum Nachdenken. Nicht zum Nachbeten."
+defaultTheme = "auto"
+ShowReadingTime = true
+ShowCodeCopyButtons = true
+ShowPostNavLinks = true
+ShowToc = false
+disableSpecial1stPost = true
+
+[params.homeInfoParams]
+Title = "Prompt zum Sonntag"
+Content = "Zum Nachdenken. Nicht zum Nachbeten."
+
+[[menu.main]]
+name = "Tags"
+url = "tags/"
+weight = 10
+
+[[menu.main]]
+name = "Archive"
+url = "archives/"
+weight = 20
+
+[[menu.main]]
+name = "Search"
+url = "search/"
+weight = 30
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
