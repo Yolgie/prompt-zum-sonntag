@@ -1,0 +1,11 @@
+{{/* Enhance PaperMod's language menu, leaving its links intact without JS. */}}
+<select id="reading-language" hidden aria-label="{{ i18n "readingPreference" }}" title="{{ i18n "readingPreference" }}">
+  <option value="" disabled>{{ i18n "chooseLanguage" }}</option>
+  {{- range hugo.Sites }}
+    <option value="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Label }}</option>
+  {{- end }}
+  <option value="original">{{ i18n "originalLanguage" }}</option>
+</select>
+{{- with resources.Get "js/reading-language.js" | minify | fingerprint }}
+  <script defer src="{{ .RelPermalink }}"></script>
+{{- end }}

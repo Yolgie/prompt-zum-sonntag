@@ -19,13 +19,37 @@ Open http://localhost:1313/prompt-zum-sonntag/.
 
 ## Writing
 
-Create articles as `content/posts/<slug>/index.md` with YAML front matter. Keep images alongside the article and use relative paths. Prefer standard Markdown to generator-specific shortcodes.
+Each post lives in `content/posts/<slug>/`. Create the original in either language.
+For example, to start in German, run
 
 ```sh
-mise exec -- hugo new content posts/my-article/index.md
+mise exec -- hugo new content posts/my-article/index.de.md
 ```
 
-Set `draft: false` when ready to publish.
+Use `index.en.md` for an English original. The archetype sets `originalLang`
+from the filename. Keep images alongside the article and use relative paths.
+Prefer standard Markdown to generator-specific shortcodes.
+
+To add an AI translation, copy the original to the other filename in the
+same folder. Translate the title, text, and tags. Keep the date, image paths,
+and **the same `originalLang` in both files**. For a German original, both files
+contain `originalLang: de`. Hugo pairs the files automatically.
+
+Review each version and set `draft: false` when ready. The original can go
+live first. A translation needs its published original. The build checks
+the language metadata. Translation happens before the build, so remember to
+update the translated file after editing the original.
+
+## Reading languages
+
+English uses the existing URLs and German uses `/de/`. The header saves the
+reader's choice of English, Deutsch, or the original language in this browser.
+Original language follows each post's `originalLang` and leaves the language
+of lists and search unchanged. If a version is missing, the current page stays open.
+
+The links below a title use `?read=en` or `?read=de` to open a specific version
+without changing the saved preference. These links and the AI disclosure work
+with JavaScript disabled.
 
 ## Deployment
 

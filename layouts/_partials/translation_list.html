@@ -1,0 +1,36 @@
+{{- if and .IsPage (eq .Section "posts") -}}
+  {{- $source := .Params.originalLang | default .Lang -}}
+  {{- range .AllTranslations -}}
+    {{- if ne (.Params.originalLang | default .Lang) $source -}}
+      {{- errorf "Set the same originalLang on both versions of %s" $.RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $original := where .AllTranslations "Lang" $source -}}
+  {{- if not $original -}}
+    {{- errorf "Missing original post for originalLang %q on %s" $source .RelPermalink -}}
+  {{- end -}}
+
+  <div class="post-languages" data-original="{{ $source }}">
+    {{- range .AllTranslations }}
+      {{- $kind := cond (eq .Lang $source) "Original" (i18n "aiTranslation") }}
+      {{- if eq .Lang $.Lang }}
+        <strong aria-current="page"><span lang="{{ .Lang }}">{{ .Language.Label }}</span> ({{ $kind }})</strong>
+      {{- else }}
+        <a href="{{ .RelPermalink }}?read={{ .Lang }}" hreflang="{{ .Lang }}"><span lang="{{ .Lang }}">{{ .Language.Label }}</span> ({{ $kind }})</a>
+      {{- end }}
+    {{- end }}
+  </div>
+  {{- if ne .Lang $source }}
+    {{- with index $original 0 }}
+      <aside class="translation-notice">
+        {{ i18n "translationNotice" }}
+        <a href="{{ .RelPermalink }}?read={{ .Lang }}" hreflang="{{ .Lang }}">{{ i18n "readOriginal" }}</a>
+      </aside>
+    {{- end }}
+  {{- end }}
+{{- else if .IsTranslated -}}
+  {{ i18n "translations" }}
+  {{- range .Translations }}
+    <a href="{{ .RelPermalink }}?read={{ .Lang }}" hreflang="{{ .Lang }}">{{ .Language.Label }}</a>
+  {{- end }}
+{{- end -}}
