@@ -31,7 +31,7 @@ from the filename. Keep images alongside the article and use relative paths.
 Prefer standard Markdown to generator-specific shortcodes.
 
 To add an AI translation, copy the original to the other filename in the
-same folder. Translate the title, text, and tags. Keep the date, image paths,
+same folder. Translate the title and text. Keep the date, image paths, tags,
 and **the same `originalLang` in both files**. For a German original, both files
 contain `originalLang: de`. Hugo pairs the files automatically.
 
@@ -39,6 +39,13 @@ Review each version and set `draft: false` when ready. The original can go
 live first. A translation needs its published original. The build checks
 the language metadata. Translation happens before the build, so remember to
 update the translated file after editing the original.
+
+### Tags
+
+Use the same tag IDs on both versions so the language menu can switch between
+matching tag pages. Translate a tag once in `content/tags/<id>/_index.de.md`
+(or `_index.en.md` for English). For example, `in-progress` appears in German
+as “In Arbeit” with the slug `in-arbeit`. Names like Hugo can stay the same.
 
 ## Reading languages
 

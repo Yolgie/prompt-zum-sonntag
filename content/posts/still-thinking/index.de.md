@@ -4,9 +4,9 @@ originalLang: en
 date: 2026-12-11T10:42:00+01:00
 draft: false
 tags:
-  - in-arbeit
-  - im-aufbau
-  - soll-ich-das-machen
+  - in-progress
+  - under-construction
+  - should-i-do-this
 ---
 
 Ich denke immer noch gern an die „Under Construction“-Seiten aus den Anfangstagen des Internets zurück. Irgendwie fühlt es sich richtig an, genau so anzufangen.
