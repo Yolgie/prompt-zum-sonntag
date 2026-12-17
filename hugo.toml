@@ -1,11 +1,25 @@
 baseURL = "https://yolgie.github.io/prompt-zum-sonntag/"
 title = "Prompt zum Sonntag"
-locale = "en"
 defaultContentLanguage = "en"
 theme = "PaperMod"
 timeZone = "Europe/Vienna"
 
+[languages.en]
+label = "English"
+locale = "en"
+weight = 1
+
+[languages.de]
+label = "Deutsch"
+locale = "de-AT"
+weight = 2
+
+[languages.de.params.homeInfoParams]
+Title = "Zum Nachdenken. Nicht zum Nachbeten."
+Content = "Gedanken über das Leben, das Universum und den ganzen Rest."
+
 [params]
+displayFullLangName = true
 description = "Zum Nachdenken. Nicht zum Nachbeten."
 defaultTheme = "auto"
 ShowReadingTime = true
@@ -23,18 +37,33 @@ name = "github"
 title = "View source on GitHub"
 url = "https://github.com/Yolgie/prompt-zum-sonntag"
 
-[[menu.main]]
+[[languages.en.menu.main]]
 name = "Tags"
 url = "tags/"
 weight = 10
 
-[[menu.main]]
+[[languages.en.menu.main]]
 name = "Archive"
 url = "archives/"
 weight = 20
 
-[[menu.main]]
+[[languages.en.menu.main]]
 name = "Search"
+url = "search/"
+weight = 30
+
+[[languages.de.menu.main]]
+name = "Tags"
+url = "tags/"
+weight = 10
+
+[[languages.de.menu.main]]
+name = "Archiv"
+url = "archives/"
+weight = 20
+
+[[languages.de.menu.main]]
+name = "Suche"
 url = "search/"
 weight = 30
 

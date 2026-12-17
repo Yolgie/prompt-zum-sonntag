@@ -1,5 +1,6 @@
 ---
 title: "Still thinking"
+originalLang: en
 date: 2026-12-11T10:42:00+01:00
 draft: false
 tags:
