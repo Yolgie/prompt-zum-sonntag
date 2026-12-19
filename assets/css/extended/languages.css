@@ -1,0 +1,46 @@
+#reading-language {
+    min-height: 2rem;
+    padding: 0.25rem 0.5rem;
+    font: inherit;
+    font-size: 0.9375rem;
+    color: var(--primary);
+    background-color: var(--theme);
+    border: 1px solid var(--tertiary);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.post-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+    margin-top: 0.65rem;
+}
+
+.post-languages strong {
+    color: var(--primary);
+}
+
+.translation-notice {
+    margin-top: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    background: var(--code-bg);
+    border-inline-start: 3px solid var(--tertiary);
+    color: var(--content);
+}
+
+.translation-notice a {
+    color: inherit;
+    white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+    .logo-switches {
+        min-height: 0;
+        line-height: 1.5;
+    }
+
+    .header-nav .menu {
+        line-height: 3rem;
+    }
+}

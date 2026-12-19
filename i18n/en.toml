@@ -1,0 +1,7 @@
+chooseLanguage = "Read in…"
+readingPreference = "Preferred reading language"
+originalLanguage = "Original language"
+aiTranslation = "AI translation"
+translatedByAI = "Translated by AI"
+translationNotice = "Translated by AI from German."
+readOriginal = "Read the German original"
