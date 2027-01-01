@@ -1,0 +1,7 @@
+chooseLanguage = "Lesesprache"
+readingPreference = "Bevorzugte Lesesprache"
+originalLanguage = "Originalsprache"
+aiTranslation = "KI-Übersetzung"
+translatedByAI = "Von KI übersetzt"
+translationNotice = "Von KI aus dem Englischen übersetzt."
+readOriginal = "Englisches Original lesen"
